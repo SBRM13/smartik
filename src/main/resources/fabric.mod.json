@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "panto_custom_emblems",
+  "version": "1.0.0",
+  "name": "Panto Custom Emblems",
+  "description": "Adds local folder loading of <= 128x128 pixel-art gang emblems to Benefactor Panto.",
+  "environment": "*",
+  "mixins": [
+    "panto_custom_emblems.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "pico": ">=3.5.0"
+  }
+}
