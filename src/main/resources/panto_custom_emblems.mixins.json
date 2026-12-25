@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.customemblems.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PicoMixin",
+    "PriceMixin"
+  ],
+  "client": [
+    "GarageMixin",
+    "ClientRenderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
